@@ -1,0 +1,3 @@
+psutil
+pygetwindow
+tkinterdnd2; sys_platform == "win32"
